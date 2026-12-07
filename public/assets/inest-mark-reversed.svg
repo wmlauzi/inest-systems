@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="iNest Systems mark">
+  <rect width="48" height="48" rx="12" fill="#1A293E"/>
+  <circle cx="24" cy="13" r="4.2" fill="#58B3F5"/>
+  <rect x="20.5" y="21" width="7" height="13" rx="3.5" fill="#fff"/>
+  <path d="M10 36.5Q24 46.5 38 36.5" fill="none" stroke="#58B3F5" stroke-width="3" stroke-linecap="round"/>
+</svg>

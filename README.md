@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # iNest Systems website
 
 React and Vite foundation for the ten-page iNest Systems website.
@@ -30,3 +31,6 @@ npm run lint
 - `/contact`
 
 Page routes are currently accessible placeholders; page designs will be implemented in later stages.
+=======
+# inest-systems
+>>>>>>> origin/main
